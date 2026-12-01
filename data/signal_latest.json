@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 21:01",
+  "updated_at": "2026-12-01 11:26",
   "signals": {
     "IREN_us": {
       "ticker": "IREN",
@@ -21,12 +21,12 @@
         {
           "type": "cci_zero_cross",
           "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -86.3 → 당일 19.2"
+          "detail": "전일 -86.3 → 당일 17.6"
         },
         {
           "type": "sar_buy",
           "label": "🟢 파라볼릭 SAR 매수 신호 (하락→상승 전환)",
-          "detail": "SAR 136.88  <  종가 193.45"
+          "detail": "SAR 136.88  <  종가 192.42"
         }
       ]
     },
@@ -50,7 +50,7 @@
         {
           "type": "cci_100_cross",
           "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
-          "detail": "전일 80.2 → 당일 164.4"
+          "detail": "전일 80.2 → 당일 164.8"
         },
         {
           "type": "ribbon_buy",
@@ -79,7 +79,7 @@
         {
           "type": "stoch_golden_cross",
           "label": "🟡 Slow Stoch %K/%D 골든크로스",
-          "detail": "%K 49.2  ↑  %D 41.4"
+          "detail": "%K 49.4  ↑  %D 41.4"
         }
       ]
     },
@@ -144,12 +144,12 @@
         {
           "type": "cci_100_cross",
           "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
-          "detail": "전일 55.9 → 당일 153.0"
+          "detail": "전일 55.9 → 당일 153.1"
         },
         {
           "type": "sar_buy",
           "label": "🟢 파라볼릭 SAR 매수 신호 (하락→상승 전환)",
-          "detail": "SAR 174.96  <  종가 242.61"
+          "detail": "SAR 174.96  <  종가 242.64"
         }
       ]
     },
@@ -173,7 +173,7 @@
         {
           "type": "cci_zero_cross",
           "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -47.6 → 당일 5.3"
+          "detail": "전일 -47.6 → 당일 4.8"
         }
       ]
     },
@@ -201,32 +201,15 @@
         }
       ]
     },
-    "036540_kosdaq": {
-      "ticker": "036540",
+    "417200_kosdaq": {
+      "ticker": "417200",
       "market": "kosdaq",
-      "name": "SFA반도체",
+      "name": "LS머트리얼즈",
       "signals": [
         {
-          "type": "sar_sell",
-          "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
-          "detail": "SAR 9900.0  >  종가 8440.0"
-        }
-      ]
-    },
-    "166090_kosdaq": {
-      "ticker": "166090",
-      "market": "kosdaq",
-      "name": "하나머티리얼즈",
-      "signals": [
-        {
-          "type": "stoch_oversold_exit",
-          "label": "🔵 Slow Stoch %K 침체선(20) 상향돌파",
-          "detail": "%K 13.7 → 21.6  |  %D 17.9"
-        },
-        {
-          "type": "stoch_golden_cross",
-          "label": "🟡 Slow Stoch %K/%D 골든크로스",
-          "detail": "%K 21.6  ↑  %D 17.9"
+          "type": "cci_100_cross",
+          "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
+          "detail": "전일 57.3 → 당일 157.0"
         }
       ]
     },
@@ -248,14 +231,9 @@
       "name": "디앤디파마텍",
       "signals": [
         {
-          "type": "cci_zero_cross",
-          "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -51.1 → 당일 68.8"
-        },
-        {
-          "type": "sar_buy",
-          "label": "🟢 파라볼릭 SAR 매수 신호 (하락→상승 전환)",
-          "detail": "SAR 30650.0  <  종가 42150.0"
+          "type": "ribbon_buy",
+          "label": "🟢 Ribbon 매수 신호 (하락→상승 전환)",
+          "detail": "전일 norm -0.002 → 당일 norm 0.044"
         }
       ]
     },
@@ -267,7 +245,7 @@
         {
           "type": "cci_zero_cross",
           "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -33.9 → 당일 73.3"
+          "detail": "전일 -33.9 → 당일 73.2"
         },
         {
           "type": "sar_buy",
@@ -300,15 +278,15 @@
         }
       ]
     },
-    "003670_kospi": {
-      "ticker": "003670",
+    "007660_kospi": {
+      "ticker": "007660",
       "market": "kospi",
-      "name": "포스코퓨처엠",
+      "name": "이수페타시스",
       "signals": [
         {
-          "type": "ribbon_buy",
-          "label": "🟢 Ribbon 매수 신호 (하락→상승 전환)",
-          "detail": "전일 norm -0.024 → 당일 norm 0.009"
+          "type": "cci_zero_cross",
+          "label": "📈 CCI 기준선(0) 상향돌파",
+          "detail": "전일 -16.2 → 당일 26.1"
         }
       ]
     }
