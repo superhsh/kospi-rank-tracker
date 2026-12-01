@@ -1,76 +1,26 @@
 {
-  "updated_at": "2026-11-28 05:40",
+  "updated_at": "2026-12-01 13:18",
   "summary": {
     "kr": 0,
-    "us": 7,
-    "coin": 2
+    "us": 2,
+    "coin": 0
   },
   "kr": [],
   "us": [
     {
-      "ticker": "AMGN",
-      "name": "AMGN",
+      "ticker": "TSLA",
+      "name": "TSLA",
       "market": "us",
-      "prev_norm": -0.0238,
-      "curr_norm": 0.0126
+      "prev_norm": -0.0112,
+      "curr_norm": 0.0325
     },
     {
-      "ticker": "LIN",
-      "name": "LIN",
+      "ticker": "QCOM",
+      "name": "QCOM",
       "market": "us",
-      "prev_norm": -0.0368,
-      "curr_norm": 0.0053
-    },
-    {
-      "ticker": "CTAS",
-      "name": "CTAS",
-      "market": "us",
-      "prev_norm": -0.0183,
-      "curr_norm": 0.0009
-    },
-    {
-      "ticker": "PAYX",
-      "name": "PAYX",
-      "market": "us",
-      "prev_norm": -0.0092,
-      "curr_norm": 0.0149
-    },
-    {
-      "ticker": "A",
-      "name": "A",
-      "market": "us",
-      "prev_norm": -0.0006,
-      "curr_norm": 0.0162
-    },
-    {
-      "ticker": "AMP",
-      "name": "AMP",
-      "market": "us",
-      "prev_norm": -0.0132,
-      "curr_norm": 0.0025
-    },
-    {
-      "ticker": "BBY",
-      "name": "BBY",
-      "market": "us",
-      "prev_norm": -0.0154,
-      "curr_norm": 0.0082
+      "prev_norm": -0.0172,
+      "curr_norm": 0.0035
     }
   ],
-  "coin": [
-    {
-      "ticker": "USDT",
-      "name": "Tether",
-      "market": "coin",
-      "prev_norm": -0.0035,
-      "curr_norm": 0.004
-    },
-    {
-      "ticker": "DAI",
-      "name": "Dai",
-      "market": "coin",
-      "prev_norm": -0.0064,
-      "curr_norm": 0.0005
-    }
-  ]
+  "coin": []
 }
