@@ -1,26 +1,139 @@
 {
-  "updated_at": "2026-12-01 13:18",
+  "updated_at": "2026-12-02 19:23",
   "summary": {
     "kr": 0,
-    "us": 2,
-    "coin": 0
+    "us": 16,
+    "coin": 2
   },
   "kr": [],
   "us": [
     {
-      "ticker": "TSLA",
-      "name": "TSLA",
+      "ticker": "AMZN",
+      "name": "AMZN",
       "market": "us",
-      "prev_norm": -0.0112,
+      "prev_norm": -0.0163,
+      "curr_norm": 0.0052
+    },
+    {
+      "ticker": "GOOG",
+      "name": "GOOG",
+      "market": "us",
+      "prev_norm": -0.0049,
+      "curr_norm": 0.0385
+    },
+    {
+      "ticker": "AVGO",
+      "name": "AVGO",
+      "market": "us",
+      "prev_norm": -0.0326,
+      "curr_norm": 0.0099
+    },
+    {
+      "ticker": "PLTR",
+      "name": "PLTR",
+      "market": "us",
+      "prev_norm": -0.0337,
       "curr_norm": 0.0325
     },
     {
-      "ticker": "QCOM",
-      "name": "QCOM",
+      "ticker": "CSCO",
+      "name": "CSCO",
       "market": "us",
-      "prev_norm": -0.0172,
-      "curr_norm": 0.0035
+      "prev_norm": -0.0505,
+      "curr_norm": 0.0009
+    },
+    {
+      "ticker": "INTC",
+      "name": "INTC",
+      "market": "us",
+      "prev_norm": -0.0472,
+      "curr_norm": 0.0034
+    },
+    {
+      "ticker": "KLAC",
+      "name": "KLAC",
+      "market": "us",
+      "prev_norm": -0.001,
+      "curr_norm": 0.0282
+    },
+    {
+      "ticker": "MAR",
+      "name": "MAR",
+      "market": "us",
+      "prev_norm": -0.0025,
+      "curr_norm": 0.0169
+    },
+    {
+      "ticker": "CSX",
+      "name": "CSX",
+      "market": "us",
+      "prev_norm": -0.0313,
+      "curr_norm": 0.0023
+    },
+    {
+      "ticker": "NXPI",
+      "name": "NXPI",
+      "market": "us",
+      "prev_norm": -0.0055,
+      "curr_norm": 0.0188
+    },
+    {
+      "ticker": "RKLB",
+      "name": "RKLB",
+      "market": "us",
+      "prev_norm": -0.0087,
+      "curr_norm": 0.0374
+    },
+    {
+      "ticker": "CRWV",
+      "name": "CRWV",
+      "market": "us",
+      "prev_norm": -0.0084,
+      "curr_norm": 0.0319
+    },
+    {
+      "ticker": "AXON",
+      "name": "AXON",
+      "market": "us",
+      "prev_norm": -0.0141,
+      "curr_norm": 0.0141
+    },
+    {
+      "ticker": "ALNY",
+      "name": "ALNY",
+      "market": "us",
+      "prev_norm": -0.0397,
+      "curr_norm": 0.0103
+    },
+    {
+      "ticker": "AME",
+      "name": "AME",
+      "market": "us",
+      "prev_norm": -0.0479,
+      "curr_norm": 0.0017
+    },
+    {
+      "ticker": "BALL",
+      "name": "BALL",
+      "market": "us",
+      "prev_norm": -0.0088,
+      "curr_norm": 0.0036
     }
   ],
-  "coin": []
+  "coin": [
+    {
+      "ticker": "LEO",
+      "name": "LEO Token",
+      "market": "coin",
+      "prev_norm": -0.0293,
+      "curr_norm": 0.0114
+    },
+    {
+      "ticker": "NEAR",
+      "name": "NEAR Protocol",
+      "market": "coin",
+      "prev_norm": -0.0119,
+      "curr_norm": 0.0085
+    }
+  ]
 }
