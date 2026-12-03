@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 10:02",
+  "updated_at": "2026-12-03 21:58",
   "signals": {
     "PLUG_us": {
       "ticker": "PLUG",
@@ -7,9 +7,9 @@
       "name": "PLUG",
       "signals": [
         {
-          "type": "cci_zero_cross",
-          "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -17.0 → 당일 0.7"
+          "type": "ribbon_buy",
+          "label": "🟢 Ribbon 매수 신호 (하락→상승 전환)",
+          "detail": "전일 norm -0.034 → 당일 norm 0.009"
         }
       ]
     },
@@ -19,38 +19,38 @@
       "name": "IONQ",
       "signals": [
         {
-          "type": "cci_zero_cross",
-          "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -0.0 → 당일 17.0"
-        }
-      ]
-    },
-    "RKLB_us": {
-      "ticker": "RKLB",
-      "market": "us",
-      "name": "RKLB",
-      "signals": [
-        {
-          "type": "sar_buy",
-          "label": "🟢 파라볼릭 SAR 매수 신호 (하락→상승 전환)",
-          "detail": "SAR 42.12  <  종가 58.56"
+          "type": "cci_100_cross",
+          "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
+          "detail": "전일 17.0 → 당일 105.6"
         },
         {
           "type": "ribbon_buy",
           "label": "🟢 Ribbon 매수 신호 (하락→상승 전환)",
-          "detail": "전일 norm -0.009 → 당일 norm 0.036"
+          "detail": "전일 norm -0.026 → 당일 norm 0.07"
         }
       ]
     },
-    "HOOD_us": {
-      "ticker": "HOOD",
+    "ASTS_us": {
+      "ticker": "ASTS",
       "market": "us",
-      "name": "HOOD",
+      "name": "ASTS",
       "signals": [
         {
           "type": "cci_zero_cross",
           "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -8.2 → 당일 3.1"
+          "detail": "전일 -1.5 → 당일 21.8"
+        }
+      ]
+    },
+    "RGTI_us": {
+      "ticker": "RGTI",
+      "market": "us",
+      "name": "RGTI",
+      "signals": [
+        {
+          "type": "ribbon_buy",
+          "label": "🟢 Ribbon 매수 신호 (하락→상승 전환)",
+          "detail": "전일 norm -0.045 → 당일 norm 0.052"
         }
       ]
     },
@@ -60,9 +60,21 @@
       "name": "FCEL",
       "signals": [
         {
+          "type": "cci_100_cross",
+          "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
+          "detail": "전일 92.0 → 당일 119.7"
+        }
+      ]
+    },
+    "OKLO_us": {
+      "ticker": "OKLO",
+      "market": "us",
+      "name": "OKLO",
+      "signals": [
+        {
           "type": "ribbon_buy",
           "label": "🟢 Ribbon 매수 신호 (하락→상승 전환)",
-          "detail": "전일 norm -0.057 → 당일 norm 0.03"
+          "detail": "전일 norm -0.007 → 당일 norm 0.025"
         }
       ]
     },
@@ -72,62 +84,113 @@
       "name": "BWXT",
       "signals": [
         {
+          "type": "ribbon_buy",
+          "label": "🟢 Ribbon 매수 신호 (하락→상승 전환)",
+          "detail": "전일 norm -0.009 → 당일 norm 0.062"
+        }
+      ]
+    },
+    "VRT_us": {
+      "ticker": "VRT",
+      "market": "us",
+      "name": "VRT",
+      "signals": [
+        {
           "type": "cci_100_cross",
           "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
-          "detail": "전일 34.5 → 당일 102.3"
+          "detail": "전일 79.8 → 당일 119.4"
         },
         {
           "type": "sar_buy",
           "label": "🟢 파라볼릭 SAR 매수 신호 (하락→상승 전환)",
-          "detail": "SAR 108.17  <  종가 126.69"
-        }
-      ]
-    },
-    "AVGO_us": {
-      "ticker": "AVGO",
-      "market": "us",
-      "name": "AVGO",
-      "signals": [
+          "detail": "SAR 160.03  <  종가 205.54"
+        },
         {
           "type": "ribbon_buy",
           "label": "🟢 Ribbon 매수 신호 (하락→상승 전환)",
-          "detail": "전일 norm -0.033 → 당일 norm 0.006"
+          "detail": "전일 norm -0.02 → 당일 norm 0.013"
         }
       ]
     },
-    "NVDA_us": {
-      "ticker": "NVDA",
+    "ALAB_us": {
+      "ticker": "ALAB",
       "market": "us",
-      "name": "NVDA",
+      "name": "ALAB",
       "signals": [
         {
-          "type": "stoch_golden_cross",
-          "label": "🟡 Slow Stoch %K/%D 골든크로스",
-          "detail": "%K 56.1  ↑  %D 55.8"
+          "type": "cci_zero_cross",
+          "label": "📈 CCI 기준선(0) 상향돌파",
+          "detail": "전일 -20.6 → 당일 38.0"
+        },
+        {
+          "type": "ribbon_buy",
+          "label": "🟢 Ribbon 매수 신호 (하락→상승 전환)",
+          "detail": "전일 norm -0.013 → 당일 norm 0.008"
         }
       ]
     },
-    "NBIX_us": {
-      "ticker": "NBIX",
+    "AMD_us": {
+      "ticker": "AMD",
       "market": "us",
-      "name": "NBIX",
+      "name": "AMD",
+      "signals": [
+        {
+          "type": "cci_zero_cross",
+          "label": "📈 CCI 기준선(0) 상향돌파",
+          "detail": "전일 -26.1 → 당일 9.6"
+        }
+      ]
+    },
+    "NTAP_us": {
+      "ticker": "NTAP",
+      "market": "us",
+      "name": "NTAP",
+      "signals": [
+        {
+          "type": "cci_zero_cross",
+          "label": "📈 CCI 기준선(0) 상향돌파",
+          "detail": "전일 -60.2 → 당일 22.0"
+        }
+      ]
+    },
+    "LITE_us": {
+      "ticker": "LITE",
+      "market": "us",
+      "name": "LITE",
       "signals": [
         {
           "type": "cci_100_cross",
           "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
-          "detail": "전일 37.7 → 당일 126.0"
+          "detail": "전일 35.3 → 당일 106.6"
         }
       ]
     },
-    "PLTR_us": {
-      "ticker": "PLTR",
+    "SNDK_us": {
+      "ticker": "SNDK",
       "market": "us",
-      "name": "PLTR",
+      "name": "SNDK",
       "signals": [
+        {
+          "type": "cci_zero_cross",
+          "label": "📈 CCI 기준선(0) 상향돌파",
+          "detail": "전일 -53.9 → 당일 10.3"
+        }
+      ]
+    },
+    "INTC_us": {
+      "ticker": "INTC",
+      "market": "us",
+      "name": "INTC",
+      "signals": [
+        {
+          "type": "cci_100_cross",
+          "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
+          "detail": "전일 82.0 → 당일 127.6"
+        },
         {
           "type": "ribbon_buy",
           "label": "🟢 Ribbon 매수 신호 (하락→상승 전환)",
-          "detail": "전일 norm -0.034 → 당일 norm 0.036"
+          "detail": "전일 norm -0.001 → 당일 norm 0.052"
         }
       ]
     },
@@ -137,21 +200,26 @@
       "name": "CRWV",
       "signals": [
         {
-          "type": "ribbon_buy",
-          "label": "🟢 Ribbon 매수 신호 (하락→상승 전환)",
-          "detail": "전일 norm -0.008 → 당일 norm 0.03"
-        }
-      ]
-    },
-    "CRML_us": {
-      "ticker": "CRML",
-      "market": "us",
-      "name": "CRML",
-      "signals": [
+          "type": "cci_100_cross",
+          "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
+          "detail": "전일 68.0 → 당일 109.1"
+        },
         {
           "type": "sar_buy",
           "label": "🟢 파라볼릭 SAR 매수 신호 (하락→상승 전환)",
-          "detail": "SAR 2.65  <  종가 3.54"
+          "detail": "SAR 37.4  <  종가 54.62"
+        }
+      ]
+    },
+    "MSTR_us": {
+      "ticker": "MSTR",
+      "market": "us",
+      "name": "MSTR",
+      "signals": [
+        {
+          "type": "sar_sell",
+          "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
+          "detail": "SAR 87.41  >  종가 70.96"
         }
       ]
     },
@@ -189,27 +257,51 @@
         }
       ]
     },
+    "ATOM_coin": {
+      "ticker": "ATOM",
+      "market": "coin",
+      "name": "Cosmos Hub",
+      "signals": [
+        {
+          "type": "cci_zero_cross",
+          "label": "📈 CCI 기준선(0) 상향돌파",
+          "detail": "전일 -19.1 → 당일 0.4"
+        }
+      ]
+    },
     "CACI_us": {
       "ticker": "CACI",
       "market": "us",
       "name": "CACI",
       "signals": [
         {
-          "type": "cci_100_cross",
-          "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
-          "detail": "전일 16.6 → 당일 174.9"
+          "type": "ribbon_buy",
+          "label": "🟢 Ribbon 매수 신호 (하락→상승 전환)",
+          "detail": "전일 norm -0.006 → 당일 norm 0.082"
         }
       ]
     },
-    "RDW_us": {
-      "ticker": "RDW",
+    "MCHP_us": {
+      "ticker": "MCHP",
       "market": "us",
-      "name": "RDW",
+      "name": "MCHP",
       "signals": [
         {
-          "type": "cci_zero_cross",
-          "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -6.1 → 당일 3.8"
+          "type": "cci_100_cross",
+          "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
+          "detail": "전일 31.7 → 당일 161.5"
+        }
+      ]
+    },
+    "SPIR_us": {
+      "ticker": "SPIR",
+      "market": "us",
+      "name": "SPIR",
+      "signals": [
+        {
+          "type": "ribbon_buy",
+          "label": "🟢 Ribbon 매수 신호 (하락→상승 전환)",
+          "detail": "전일 norm -0.006 → 당일 norm 0.021"
         }
       ]
     },
@@ -219,9 +311,21 @@
       "name": "NXP Semiconductors N.V.",
       "signals": [
         {
-          "type": "ribbon_buy",
-          "label": "🟢 Ribbon 매수 신호 (하락→상승 전환)",
-          "detail": "전일 norm -0.006 → 당일 norm 0.014"
+          "type": "cci_100_cross",
+          "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
+          "detail": "전일 88.6 → 당일 190.5"
+        }
+      ]
+    },
+    "MRVL_us": {
+      "ticker": "MRVL",
+      "market": "us",
+      "name": "Marvell Technology, Inc.",
+      "signals": [
+        {
+          "type": "cci_100_cross",
+          "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
+          "detail": "전일 34.4 → 당일 112.7"
         }
       ]
     }
