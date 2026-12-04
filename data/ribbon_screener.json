@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-03 22:59",
+  "updated_at": "2026-12-04 12:14",
   "summary": {
     "kr": 0,
     "us": 8,
-    "coin": 1
+    "coin": 0
   },
   "kr": [],
   "us": [
@@ -64,13 +64,5 @@
       "curr_norm": 0.0084
     }
   ],
-  "coin": [
-    {
-      "ticker": "BCH",
-      "name": "Bitcoin Cash",
-      "market": "coin",
-      "prev_norm": -0.006,
-      "curr_norm": 0.0153
-    }
-  ]
+  "coin": []
 }
