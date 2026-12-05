@@ -1,67 +1,39 @@
 {
-  "updated_at": "2026-12-04 12:14",
+  "updated_at": "2026-12-05 05:25",
   "summary": {
     "kr": 0,
-    "us": 8,
+    "us": 4,
     "coin": 0
   },
   "kr": [],
   "us": [
     {
-      "ticker": "SPCX",
-      "name": "SPCX",
+      "ticker": "MRVL",
+      "name": "MRVL",
       "market": "us",
-      "prev_norm": -0.0138,
-      "curr_norm": 0.0109
+      "prev_norm": -0.0352,
+      "curr_norm": 0.0031
     },
     {
-      "ticker": "CSCO",
-      "name": "CSCO",
+      "ticker": "AEP",
+      "name": "AEP",
       "market": "us",
-      "prev_norm": -0.0017,
-      "curr_norm": 0.0815
+      "prev_norm": -0.0013,
+      "curr_norm": 0.0151
     },
     {
-      "ticker": "INTC",
-      "name": "INTC",
+      "ticker": "BKR",
+      "name": "BKR",
       "market": "us",
-      "prev_norm": -0.0008,
-      "curr_norm": 0.0522
+      "prev_norm": -0.0198,
+      "curr_norm": 0.0126
     },
     {
-      "ticker": "CRWD",
-      "name": "CRWD",
+      "ticker": "MO",
+      "name": "MO",
       "market": "us",
-      "prev_norm": -0.0332,
-      "curr_norm": 0.0545
-    },
-    {
-      "ticker": "DASH",
-      "name": "DASH",
-      "market": "us",
-      "prev_norm": -0.0266,
-      "curr_norm": 0.0065
-    },
-    {
-      "ticker": "MELI",
-      "name": "MELI",
-      "market": "us",
-      "prev_norm": -0.0138,
-      "curr_norm": 0.0099
-    },
-    {
-      "ticker": "TER",
-      "name": "TER",
-      "market": "us",
-      "prev_norm": -0.0213,
-      "curr_norm": 0.0299
-    },
-    {
-      "ticker": "ALAB",
-      "name": "ALAB",
-      "market": "us",
-      "prev_norm": -0.0126,
-      "curr_norm": 0.0084
+      "prev_norm": -0.0334,
+      "curr_norm": 0.009
     }
   ],
   "coin": []
