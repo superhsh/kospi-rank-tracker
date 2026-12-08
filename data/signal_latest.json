@@ -1,51 +1,51 @@
 {
-  "updated_at": "2026-12-08 08:00",
+  "updated_at": "2026-12-08 20:09",
   "signals": {
-    "TSLA_us": {
-      "ticker": "TSLA",
+    "IREN_us": {
+      "ticker": "IREN",
       "market": "us",
-      "name": "TSLA",
+      "name": "IREN",
       "signals": [
         {
           "type": "sar_sell",
           "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
-          "detail": "SAR 430.5  >  종가 368.12"
+          "detail": "SAR 17.17  >  종가 13.27"
         }
       ]
     },
-    "SYM_us": {
-      "ticker": "SYM",
+    "SMR_us": {
+      "ticker": "SMR",
       "market": "us",
-      "name": "SYM",
+      "name": "SMR",
       "signals": [
         {
           "type": "sar_sell",
           "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
-          "detail": "SAR 43.08  >  종가 36.95"
+          "detail": "SAR 4.03  >  종가 3.18"
         }
       ]
     },
-    "NVDA_us": {
-      "ticker": "NVDA",
+    "RKLB_us": {
+      "ticker": "RKLB",
       "market": "us",
-      "name": "NVDA",
+      "name": "RKLB",
       "signals": [
         {
-          "type": "sar_sell",
-          "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
-          "detail": "SAR 171.23  >  종가 130.87"
+          "type": "cci_zero_cross",
+          "label": "📈 CCI 기준선(0) 상향돌파",
+          "detail": "전일 -12.3 → 당일 7.1"
         }
       ]
     },
-    "LITE_us": {
-      "ticker": "LITE",
+    "NTAP_us": {
+      "ticker": "NTAP",
       "market": "us",
-      "name": "LITE",
+      "name": "NTAP",
       "signals": [
         {
-          "type": "ribbon_buy",
-          "label": "🟢 Ribbon 매수 신호 (하락→상승 전환)",
-          "detail": "전일 norm -0.002 → 당일 norm 0.013"
+          "type": "cci_zero_cross",
+          "label": "📈 CCI 기준선(0) 상향돌파",
+          "detail": "전일 -19.5 → 당일 48.7"
         }
       ]
     },
@@ -55,33 +55,21 @@
       "name": "META",
       "signals": [
         {
+          "type": "stoch_golden_cross",
+          "label": "🟡 Slow Stoch %K/%D 골든크로스",
+          "detail": "%K 59.2  ↑  %D 56.4"
+        }
+      ]
+    },
+    "PLTR_us": {
+      "ticker": "PLTR",
+      "market": "us",
+      "name": "PLTR",
+      "signals": [
+        {
           "type": "cci_100_cross",
           "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
-          "detail": "전일 47.7 → 당일 102.2"
-        }
-      ]
-    },
-    "BMNR_us": {
-      "ticker": "BMNR",
-      "market": "us",
-      "name": "BMNR",
-      "signals": [
-        {
-          "type": "sar_sell",
-          "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
-          "detail": "SAR 14.52  >  종가 11.84"
-        }
-      ]
-    },
-    "CRML_us": {
-      "ticker": "CRML",
-      "market": "us",
-      "name": "CRML",
-      "signals": [
-        {
-          "type": "sar_sell",
-          "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
-          "detail": "SAR 3.85  >  종가 2.61"
+          "detail": "전일 85.9 → 당일 118.3"
         }
       ]
     },
@@ -91,57 +79,21 @@
       "name": "HD현대마린솔루션",
       "signals": [
         {
-          "type": "cci_100_cross",
-          "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
-          "detail": "전일 99.9 → 당일 121.9"
+          "type": "stoch_golden_cross",
+          "label": "🟡 Slow Stoch %K/%D 골든크로스",
+          "detail": "%K 58.9  ↑  %D 52.6"
         }
       ]
     },
-    "NEAR_coin": {
-      "ticker": "NEAR",
-      "market": "coin",
-      "name": "NEAR Protocol",
-      "signals": [
-        {
-          "type": "stoch_oversold_exit",
-          "label": "🔵 Slow Stoch %K 침체선(20) 상향돌파",
-          "detail": "%K 14.7 → 23.8  |  %D 15.2"
-        }
-      ]
-    },
-    "ATOM_coin": {
-      "ticker": "ATOM",
-      "market": "coin",
-      "name": "Cosmos Hub",
-      "signals": [
-        {
-          "type": "sar_sell",
-          "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
-          "detail": "SAR 2.91  >  종가 2.06"
-        }
-      ]
-    },
-    "347850_kosdaq": {
-      "ticker": "347850",
+    "090710_kosdaq": {
+      "ticker": "090710",
       "market": "kosdaq",
-      "name": "디앤디파마텍",
+      "name": "휴림로봇",
       "signals": [
         {
-          "type": "sar_sell",
-          "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
-          "detail": "SAR 46800.0  >  종가 39900.0"
-        }
-      ]
-    },
-    "007660_kospi": {
-      "ticker": "007660",
-      "market": "kospi",
-      "name": "이수페타시스",
-      "signals": [
-        {
-          "type": "cci_zero_cross",
-          "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -1.1 → 당일 4.3"
+          "type": "stoch_golden_cross",
+          "label": "🟡 Slow Stoch %K/%D 골든크로스",
+          "detail": "%K 39.0  ↑  %D 36.6"
         }
       ]
     }
