@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 20:09",
+  "updated_at": "2026-12-09 07:26",
   "signals": {
     "IREN_us": {
       "ticker": "IREN",
@@ -9,7 +9,7 @@
         {
           "type": "sar_sell",
           "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
-          "detail": "SAR 17.17  >  종가 13.27"
+          "detail": "SAR 17.17  >  종가 13.35"
         }
       ]
     },
@@ -21,7 +21,7 @@
         {
           "type": "sar_sell",
           "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
-          "detail": "SAR 4.03  >  종가 3.18"
+          "detail": "SAR 4.03  >  종가 3.22"
         }
       ]
     },
@@ -33,7 +33,7 @@
         {
           "type": "cci_zero_cross",
           "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -12.3 → 당일 7.1"
+          "detail": "전일 -12.3 → 당일 7.9"
         }
       ]
     },
@@ -45,7 +45,7 @@
         {
           "type": "cci_zero_cross",
           "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -19.5 → 당일 48.7"
+          "detail": "전일 -19.5 → 당일 47.9"
         }
       ]
     },
@@ -57,7 +57,7 @@
         {
           "type": "stoch_golden_cross",
           "label": "🟡 Slow Stoch %K/%D 골든크로스",
-          "detail": "%K 59.2  ↑  %D 56.4"
+          "detail": "%K 57.5  ↑  %D 55.9"
         }
       ]
     },
@@ -69,31 +69,60 @@
         {
           "type": "cci_100_cross",
           "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
-          "detail": "전일 85.9 → 당일 118.3"
+          "detail": "전일 85.9 → 당일 117.2"
         }
       ]
     },
-    "443060_kospi": {
-      "ticker": "443060",
+    "307950_kospi": {
+      "ticker": "307950",
       "market": "kospi",
-      "name": "HD현대마린솔루션",
+      "name": "현대오토에버",
       "signals": [
+        {
+          "type": "cci_100_cross",
+          "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
+          "detail": "전일 79.1 → 당일 105.8"
+        },
         {
           "type": "stoch_golden_cross",
           "label": "🟡 Slow Stoch %K/%D 골든크로스",
-          "detail": "%K 58.9  ↑  %D 52.6"
+          "detail": "%K 40.3  ↑  %D 36.2"
         }
       ]
     },
-    "090710_kosdaq": {
-      "ticker": "090710",
+    "036540_kosdaq": {
+      "ticker": "036540",
       "market": "kosdaq",
-      "name": "휴림로봇",
+      "name": "SFA반도체",
       "signals": [
         {
           "type": "stoch_golden_cross",
           "label": "🟡 Slow Stoch %K/%D 골든크로스",
-          "detail": "%K 39.0  ↑  %D 36.6"
+          "detail": "%K 17.6  ↑  %D 17.4"
+        }
+      ]
+    },
+    "CACI_us": {
+      "ticker": "CACI",
+      "market": "us",
+      "name": "CACI",
+      "signals": [
+        {
+          "type": "stoch_golden_cross",
+          "label": "🟡 Slow Stoch %K/%D 골든크로스",
+          "detail": "%K 97.0  ↑  %D 97.0"
+        }
+      ]
+    },
+    "003670_kospi": {
+      "ticker": "003670",
+      "market": "kospi",
+      "name": "포스코퓨처엠",
+      "signals": [
+        {
+          "type": "stoch_golden_cross",
+          "label": "🟡 Slow Stoch %K/%D 골든크로스",
+          "detail": "%K 49.5  ↑  %D 48.2"
         }
       ]
     }
