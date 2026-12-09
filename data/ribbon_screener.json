@@ -1,18 +1,25 @@
 {
-  "updated_at": "2026-12-08 09:11",
+  "updated_at": "2026-12-09 08:46",
   "summary": {
     "kr": 0,
-    "us": 1,
+    "us": 2,
     "coin": 0
   },
   "kr": [],
   "us": [
     {
-      "ticker": "LITE",
-      "name": "LITE",
+      "ticker": "SHOP",
+      "name": "SHOP",
       "market": "us",
-      "prev_norm": -0.0021,
-      "curr_norm": 0.013
+      "prev_norm": -0.0301,
+      "curr_norm": 0.0165
+    },
+    {
+      "ticker": "DDOG",
+      "name": "DDOG",
+      "market": "us",
+      "prev_norm": -0.0032,
+      "curr_norm": 0.0489
     }
   ],
   "coin": []
