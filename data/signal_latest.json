@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 23:15",
+  "updated_at": "2026-12-10 11:00",
   "signals": {
     "MU_us": {
       "ticker": "MU",
@@ -26,7 +26,7 @@
         {
           "type": "cci_zero_cross",
           "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -40.5 → 당일 31.6"
+          "detail": "전일 -40.5 → 당일 30.5"
         },
         {
           "type": "stoch_golden_cross",
@@ -157,7 +157,7 @@
         {
           "type": "cci_zero_cross",
           "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -6.2 → 당일 32.5"
+          "detail": "전일 -6.2 → 당일 32.4"
         }
       ]
     },
@@ -231,20 +231,49 @@
         }
       ]
     },
-    "307950_kospi": {
-      "ticker": "307950",
+    "064400_kospi": {
+      "ticker": "064400",
       "market": "kospi",
-      "name": "현대오토에버",
+      "name": "LG씨엔에스",
+      "signals": [
+        {
+          "type": "stoch_golden_cross",
+          "label": "🟡 Slow Stoch %K/%D 골든크로스",
+          "detail": "%K 74.3  ↑  %D 65.4"
+        }
+      ]
+    },
+    "011070_kospi": {
+      "ticker": "011070",
+      "market": "kospi",
+      "name": "LG이노텍",
       "signals": [
         {
           "type": "cci_100_cross",
           "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
-          "detail": "전일 79.1 → 당일 105.8"
+          "detail": "전일 61.4 → 당일 129.5"
         },
         {
           "type": "stoch_golden_cross",
           "label": "🟡 Slow Stoch %K/%D 골든크로스",
-          "detail": "%K 40.3  ↑  %D 36.2"
+          "detail": "%K 48.8  ↑  %D 46.6"
+        }
+      ]
+    },
+    "080220_kosdaq": {
+      "ticker": "080220",
+      "market": "kosdaq",
+      "name": "제주반도체",
+      "signals": [
+        {
+          "type": "cci_zero_cross",
+          "label": "📈 CCI 기준선(0) 상향돌파",
+          "detail": "전일 -3.1 → 당일 16.6"
+        },
+        {
+          "type": "stoch_golden_cross",
+          "label": "🟡 Slow Stoch %K/%D 골든크로스",
+          "detail": "%K 37.8  ↑  %D 33.4"
         }
       ]
     },
@@ -254,9 +283,21 @@
       "name": "SFA반도체",
       "signals": [
         {
-          "type": "stoch_golden_cross",
-          "label": "🟡 Slow Stoch %K/%D 골든크로스",
-          "detail": "%K 17.6  ↑  %D 17.4"
+          "type": "stoch_oversold_exit",
+          "label": "🔵 Slow Stoch %K 침체선(20) 상향돌파",
+          "detail": "%K 17.6 → 28.3  |  %D 19.1"
+        }
+      ]
+    },
+    "NEAR_coin": {
+      "ticker": "NEAR",
+      "market": "coin",
+      "name": "NEAR Protocol",
+      "signals": [
+        {
+          "type": "sar_sell",
+          "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
+          "detail": "SAR 49.8  >  종가 49.82"
         }
       ]
     },
@@ -304,7 +345,7 @@
         {
           "type": "cci_zero_cross",
           "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -2.7 → 당일 1.8"
+          "detail": "전일 -2.7 → 당일 10.0"
         }
       ]
     },
@@ -316,7 +357,7 @@
         {
           "type": "cci_zero_cross",
           "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -5.4 → 당일 36.2"
+          "detail": "전일 -5.4 → 당일 35.3"
         }
       ]
     },
@@ -326,9 +367,21 @@
       "name": "포스코퓨처엠",
       "signals": [
         {
-          "type": "stoch_golden_cross",
-          "label": "🟡 Slow Stoch %K/%D 골든크로스",
-          "detail": "%K 49.5  ↑  %D 48.2"
+          "type": "cci_100_cross",
+          "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
+          "detail": "전일 98.2 → 당일 110.4"
+        }
+      ]
+    },
+    "007660_kospi": {
+      "ticker": "007660",
+      "market": "kospi",
+      "name": "이수페타시스",
+      "signals": [
+        {
+          "type": "cci_zero_cross",
+          "label": "📈 CCI 기준선(0) 상향돌파",
+          "detail": "전일 -1.4 → 당일 40.5"
         }
       ]
     }
