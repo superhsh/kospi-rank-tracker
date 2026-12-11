@@ -1,41 +1,27 @@
 {
-  "updated_at": "2026-12-10 12:16",
+  "updated_at": "2026-12-11 12:58",
   "summary": {
     "kr": 0,
-    "us": 3,
+    "us": 1,
     "coin": 1
   },
   "kr": [],
   "us": [
     {
-      "ticker": "SPCX",
-      "name": "SPCX",
+      "ticker": "FANG",
+      "name": "FANG",
       "market": "us",
-      "prev_norm": -0.0007,
-      "curr_norm": 0.0141
-    },
-    {
-      "ticker": "MU",
-      "name": "MU",
-      "market": "us",
-      "prev_norm": -0.0062,
-      "curr_norm": 0.0221
-    },
-    {
-      "ticker": "SNDK",
-      "name": "SNDK",
-      "market": "us",
-      "prev_norm": -0.0178,
-      "curr_norm": 0.0066
+      "prev_norm": -0.0049,
+      "curr_norm": 0.005
     }
   ],
   "coin": [
     {
-      "ticker": "RLUSD",
-      "name": "Ripple USD",
+      "ticker": "LEO",
+      "name": "LEO Token",
       "market": "coin",
-      "prev_norm": -0.0002,
-      "curr_norm": 0.0025
+      "prev_norm": -0.0339,
+      "curr_norm": 0.0189
     }
   ]
 }
