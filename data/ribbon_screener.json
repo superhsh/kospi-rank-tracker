@@ -1,27 +1,34 @@
 {
-  "updated_at": "2026-12-11 12:58",
+  "updated_at": "2026-12-12 13:06",
   "summary": {
     "kr": 0,
-    "us": 1,
+    "us": 2,
     "coin": 1
   },
   "kr": [],
   "us": [
     {
-      "ticker": "FANG",
-      "name": "FANG",
+      "ticker": "AVGO",
+      "name": "AVGO",
       "market": "us",
-      "prev_norm": -0.0049,
-      "curr_norm": 0.005
+      "prev_norm": -0.024,
+      "curr_norm": 0.0181
+    },
+    {
+      "ticker": "NFLX",
+      "name": "NFLX",
+      "market": "us",
+      "prev_norm": -0.0271,
+      "curr_norm": 0.0099
     }
   ],
   "coin": [
     {
-      "ticker": "LEO",
-      "name": "LEO Token",
+      "ticker": "XLM",
+      "name": "Stellar",
       "market": "coin",
-      "prev_norm": -0.0339,
-      "curr_norm": 0.0189
+      "prev_norm": -0.0004,
+      "curr_norm": 0.0218
     }
   ]
 }
