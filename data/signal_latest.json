@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 03:36",
+  "updated_at": "2026-12-16 10:03",
   "signals": {
     "PLUG_us": {
       "ticker": "PLUG",
@@ -103,7 +103,7 @@
         {
           "type": "sar_sell",
           "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
-          "detail": "SAR 344500.0  >  종가 313500.0"
+          "detail": "SAR 344500.0  >  종가 314000.0"
         }
       ]
     },
@@ -115,7 +115,7 @@
         {
           "type": "sar_sell",
           "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
-          "detail": "SAR 470500.0  >  종가 414000.0"
+          "detail": "SAR 470500.0  >  종가 411500.0"
         }
       ]
     },
@@ -127,7 +127,7 @@
         {
           "type": "stoch_golden_cross",
           "label": "🟡 Slow Stoch %K/%D 골든크로스",
-          "detail": "%K 35.6  ↑  %D 28.2"
+          "detail": "%K 38.4  ↑  %D 29.1"
         }
       ]
     },
@@ -139,17 +139,17 @@
         {
           "type": "cci_zero_cross",
           "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -56.8 → 당일 107.5"
+          "detail": "전일 -56.8 → 당일 115.3"
         },
         {
           "type": "cci_100_cross",
           "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
-          "detail": "전일 -56.8 → 당일 107.5"
+          "detail": "전일 -56.8 → 당일 115.3"
         },
         {
           "type": "sar_buy",
           "label": "🟢 파라볼릭 SAR 매수 신호 (하락→상승 전환)",
-          "detail": "SAR 7600.0  <  종가 9790.0"
+          "detail": "SAR 7600.0  <  종가 9650.0"
         }
       ]
     },
@@ -182,18 +182,6 @@
         }
       ]
     },
-    "420770_kosdaq": {
-      "ticker": "420770",
-      "market": "kosdaq",
-      "name": "기가비스",
-      "signals": [
-        {
-          "type": "cci_100_cross",
-          "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
-          "detail": "전일 14.3 → 당일 100.1"
-        }
-      ]
-    },
     "NXPI_us": {
       "ticker": "NXPI",
       "market": "us",
@@ -214,12 +202,12 @@
         {
           "type": "cci_zero_cross",
           "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -6.0 → 당일 9.3"
+          "detail": "전일 -6.0 → 당일 9.8"
         },
         {
           "type": "stoch_golden_cross",
           "label": "🟡 Slow Stoch %K/%D 골든크로스",
-          "detail": "%K 31.8  ↑  %D 27.0"
+          "detail": "%K 30.6  ↑  %D 26.6"
         }
       ]
     }
