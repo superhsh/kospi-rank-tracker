@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 18:46",
+  "updated_at": "2026-12-17 02:58",
   "signals": {
     "IREN_us": {
       "ticker": "IREN",
@@ -9,12 +9,12 @@
         {
           "type": "stoch_oversold_exit",
           "label": "🔵 Slow Stoch %K 침체선(20) 상향돌파",
-          "detail": "%K 12.2 → 20.4  |  %D 15.1"
+          "detail": "%K 12.2 → 23.7  |  %D 16.2"
         },
         {
           "type": "stoch_golden_cross",
           "label": "🟡 Slow Stoch %K/%D 골든크로스",
-          "detail": "%K 20.4  ↑  %D 15.1"
+          "detail": "%K 23.7  ↑  %D 16.2"
         }
       ]
     },
@@ -26,12 +26,24 @@
         {
           "type": "cci_zero_cross",
           "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -14.1 → 당일 12.3"
+          "detail": "전일 -14.1 → 당일 17.4"
         },
         {
           "type": "stoch_oversold_exit",
           "label": "🔵 Slow Stoch %K 침체선(20) 상향돌파",
-          "detail": "%K 18.3 → 38.0  |  %D 22.0"
+          "detail": "%K 18.3 → 40.5  |  %D 22.9"
+        }
+      ]
+    },
+    "PLUG_us": {
+      "ticker": "PLUG",
+      "market": "us",
+      "name": "PLUG",
+      "signals": [
+        {
+          "type": "stoch_golden_cross",
+          "label": "🟡 Slow Stoch %K/%D 골든크로스",
+          "detail": "%K 12.8  ↑  %D 12.7"
         }
       ]
     },
@@ -43,7 +55,7 @@
         {
           "type": "stoch_golden_cross",
           "label": "🟡 Slow Stoch %K/%D 골든크로스",
-          "detail": "%K 26.3  ↑  %D 19.9"
+          "detail": "%K 29.1  ↑  %D 20.8"
         }
       ]
     },
@@ -55,7 +67,7 @@
         {
           "type": "cci_100_cross",
           "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
-          "detail": "전일 97.6 → 당일 141.9"
+          "detail": "전일 97.6 → 당일 149.7"
         }
       ]
     },
@@ -67,7 +79,7 @@
         {
           "type": "sar_sell",
           "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
-          "detail": "SAR 3.84  >  종가 3.24"
+          "detail": "SAR 3.84  >  종가 3.35"
         }
       ]
     },
@@ -79,7 +91,7 @@
         {
           "type": "stoch_golden_cross",
           "label": "🟡 Slow Stoch %K/%D 골든크로스",
-          "detail": "%K 10.1  ↑  %D 8.6"
+          "detail": "%K 12.9  ↑  %D 9.5"
         }
       ]
     },
@@ -91,7 +103,7 @@
         {
           "type": "stoch_oversold_exit",
           "label": "🔵 Slow Stoch %K 침체선(20) 상향돌파",
-          "detail": "%K 19.5 → 27.0  |  %D 18.9"
+          "detail": "%K 19.5 → 28.9  |  %D 19.6"
         }
       ]
     },
@@ -103,7 +115,7 @@
         {
           "type": "stoch_oversold_exit",
           "label": "🔵 Slow Stoch %K 침체선(20) 상향돌파",
-          "detail": "%K 10.4 → 20.2  |  %D 12.2"
+          "detail": "%K 10.4 → 21.9  |  %D 12.8"
         }
       ]
     },
@@ -115,7 +127,7 @@
         {
           "type": "stoch_oversold_exit",
           "label": "🔵 Slow Stoch %K 침체선(20) 상향돌파",
-          "detail": "%K 19.5 → 25.8  |  %D 19.7"
+          "detail": "%K 19.5 → 30.0  |  %D 21.0"
         }
       ]
     },
@@ -125,9 +137,14 @@
       "name": "BWXT",
       "signals": [
         {
+          "type": "stoch_oversold_exit",
+          "label": "🔵 Slow Stoch %K 침체선(20) 상향돌파",
+          "detail": "%K 14.9 → 23.7  |  %D 17.0"
+        },
+        {
           "type": "stoch_golden_cross",
           "label": "🟡 Slow Stoch %K/%D 골든크로스",
-          "detail": "%K 19.3  ↑  %D 15.5"
+          "detail": "%K 23.7  ↑  %D 17.0"
         }
       ]
     },
@@ -139,7 +156,7 @@
         {
           "type": "stoch_oversold_exit",
           "label": "🔵 Slow Stoch %K 침체선(20) 상향돌파",
-          "detail": "%K 17.9 → 32.4  |  %D 21.7"
+          "detail": "%K 17.9 → 36.8  |  %D 23.1"
         }
       ]
     },
@@ -151,7 +168,19 @@
         {
           "type": "cci_100_cross",
           "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
-          "detail": "전일 100.0 → 당일 113.5"
+          "detail": "전일 100.0 → 당일 117.7"
+        }
+      ]
+    },
+    "NVDA_us": {
+      "ticker": "NVDA",
+      "market": "us",
+      "name": "NVDA",
+      "signals": [
+        {
+          "type": "stoch_golden_cross",
+          "label": "🟡 Slow Stoch %K/%D 골든크로스",
+          "detail": "%K 10.9  ↑  %D 8.8"
         }
       ]
     },
@@ -161,9 +190,14 @@
       "name": "ALAB",
       "signals": [
         {
+          "type": "cci_zero_cross",
+          "label": "📈 CCI 기준선(0) 상향돌파",
+          "detail": "전일 -49.2 → 당일 19.8"
+        },
+        {
           "type": "ribbon_buy",
           "label": "🟢 Ribbon 매수 신호 (하락→상승 전환)",
-          "detail": "전일 norm -0.018 → 당일 norm 0.005"
+          "detail": "전일 norm -0.018 → 당일 norm 0.016"
         }
       ]
     },
@@ -175,7 +209,12 @@
         {
           "type": "cci_zero_cross",
           "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -67.2 → 당일 10.9"
+          "detail": "전일 -67.2 → 당일 19.4"
+        },
+        {
+          "type": "sar_buy",
+          "label": "🟢 파라볼릭 SAR 매수 신호 (하락→상승 전환)",
+          "detail": "SAR 370.4  <  종가 454.45"
         }
       ]
     },
@@ -187,17 +226,17 @@
         {
           "type": "cci_zero_cross",
           "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -31.9 → 당일 86.3"
+          "detail": "전일 -31.9 → 당일 92.6"
         },
         {
           "type": "stoch_oversold_exit",
           "label": "🔵 Slow Stoch %K 침체선(20) 상향돌파",
-          "detail": "%K 12.4 → 33.2  |  %D 19.6"
+          "detail": "%K 12.4 → 35.3  |  %D 20.3"
         },
         {
           "type": "stoch_golden_cross",
           "label": "🟡 Slow Stoch %K/%D 골든크로스",
-          "detail": "%K 33.2  ↑  %D 19.6"
+          "detail": "%K 35.3  ↑  %D 20.3"
         }
       ]
     },
@@ -209,7 +248,7 @@
         {
           "type": "stoch_golden_cross",
           "label": "🟡 Slow Stoch %K/%D 골든크로스",
-          "detail": "%K 10.9  ↑  %D 10.1"
+          "detail": "%K 12.5  ↑  %D 10.6"
         }
       ]
     },
@@ -221,7 +260,7 @@
         {
           "type": "sar_sell",
           "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
-          "detail": "SAR 177.62  >  종가 160.44"
+          "detail": "SAR 177.62  >  종가 160.06"
         }
       ]
     },
@@ -233,7 +272,43 @@
         {
           "type": "cci_100_cross",
           "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
-          "detail": "전일 97.4 → 당일 128.5"
+          "detail": "전일 97.4 → 당일 144.3"
+        }
+      ]
+    },
+    "LUNR_us": {
+      "ticker": "LUNR",
+      "market": "us",
+      "name": "LUNR",
+      "signals": [
+        {
+          "type": "stoch_golden_cross",
+          "label": "🟡 Slow Stoch %K/%D 골든크로스",
+          "detail": "%K 9.4  ↑  %D 8.7"
+        }
+      ]
+    },
+    "META_us": {
+      "ticker": "META",
+      "market": "us",
+      "name": "META",
+      "signals": [
+        {
+          "type": "cci_100_cross",
+          "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
+          "detail": "전일 93.8 → 당일 105.5"
+        }
+      ]
+    },
+    "PLTR_us": {
+      "ticker": "PLTR",
+      "market": "us",
+      "name": "PLTR",
+      "signals": [
+        {
+          "type": "stoch_golden_cross",
+          "label": "🟡 Slow Stoch %K/%D 골든크로스",
+          "detail": "%K 30.5  ↑  %D 28.1"
         }
       ]
     },
@@ -245,17 +320,29 @@
         {
           "type": "cci_zero_cross",
           "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -60.6 → 당일 3.9"
+          "detail": "전일 -60.6 → 당일 16.0"
         },
         {
           "type": "stoch_oversold_exit",
           "label": "🔵 Slow Stoch %K 침체선(20) 상향돌파",
-          "detail": "%K 13.2 → 27.7  |  %D 18.5"
+          "detail": "%K 13.2 → 32.3  |  %D 20.0"
         },
         {
           "type": "stoch_golden_cross",
           "label": "🟡 Slow Stoch %K/%D 골든크로스",
-          "detail": "%K 27.7  ↑  %D 18.5"
+          "detail": "%K 32.3  ↑  %D 20.0"
+        }
+      ]
+    },
+    "INTC_us": {
+      "ticker": "INTC",
+      "market": "us",
+      "name": "INTC",
+      "signals": [
+        {
+          "type": "stoch_golden_cross",
+          "label": "🟡 Slow Stoch %K/%D 골든크로스",
+          "detail": "%K 13.1  ↑  %D 10.2"
         }
       ]
     },
@@ -267,7 +354,7 @@
         {
           "type": "stoch_oversold_exit",
           "label": "🔵 Slow Stoch %K 침체선(20) 상향돌파",
-          "detail": "%K 7.5 → 29.3  |  %D 12.6"
+          "detail": "%K 7.5 → 37.8  |  %D 15.4"
         }
       ]
     },
@@ -279,7 +366,7 @@
         {
           "type": "stoch_golden_cross",
           "label": "🟡 Slow Stoch %K/%D 골든크로스",
-          "detail": "%K 6.7  ↑  %D 4.1"
+          "detail": "%K 9.7  ↑  %D 5.1"
         }
       ]
     },
@@ -291,31 +378,48 @@
         {
           "type": "sar_sell",
           "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
-          "detail": "SAR 151.55  >  종가 138.78"
-        }
-      ]
-    },
-    "443060_kospi": {
-      "ticker": "443060",
-      "market": "kospi",
-      "name": "HD현대마린솔루션",
-      "signals": [
+          "detail": "SAR 151.55  >  종가 140.54"
+        },
         {
-          "type": "sar_buy",
-          "label": "🟢 파라볼릭 SAR 매수 신호 (하락→상승 전환)",
-          "detail": "SAR 188100.0  <  종가 209000.0"
+          "type": "stoch_golden_cross",
+          "label": "🟡 Slow Stoch %K/%D 골든크로스",
+          "detail": "%K 21.3  ↑  %D 21.0"
         }
       ]
     },
-    "417200_kosdaq": {
-      "ticker": "417200",
-      "market": "kosdaq",
-      "name": "LS머트리얼즈",
+    "011070_kospi": {
+      "ticker": "011070",
+      "market": "kospi",
+      "name": "LG이노텍",
       "signals": [
         {
           "type": "stoch_golden_cross",
           "label": "🟡 Slow Stoch %K/%D 골든크로스",
-          "detail": "%K 30.7  ↑  %D 24.6"
+          "detail": "%K 48.6  ↑  %D 47.3"
+        }
+      ]
+    },
+    "080220_kosdaq": {
+      "ticker": "080220",
+      "market": "kosdaq",
+      "name": "제주반도체",
+      "signals": [
+        {
+          "type": "cci_zero_cross",
+          "label": "📈 CCI 기준선(0) 상향돌파",
+          "detail": "전일 -28.8 → 당일 22.2"
+        }
+      ]
+    },
+    "166090_kosdaq": {
+      "ticker": "166090",
+      "market": "kosdaq",
+      "name": "하나머티리얼즈",
+      "signals": [
+        {
+          "type": "cci_zero_cross",
+          "label": "📈 CCI 기준선(0) 상향돌파",
+          "detail": "전일 -45.8 → 당일 48.8"
         }
       ]
     },
@@ -327,12 +431,12 @@
         {
           "type": "stoch_oversold_exit",
           "label": "🔵 Slow Stoch %K 침체선(20) 상향돌파",
-          "detail": "%K 16.9 → 31.4  |  %D 21.2"
+          "detail": "%K 16.9 → 30.6  |  %D 21.0"
         },
         {
           "type": "stoch_golden_cross",
           "label": "🟡 Slow Stoch %K/%D 골든크로스",
-          "detail": "%K 31.4  ↑  %D 21.2"
+          "detail": "%K 30.6  ↑  %D 21.0"
         }
       ]
     },
@@ -344,7 +448,7 @@
         {
           "type": "sar_sell",
           "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
-          "detail": "SAR 741.53  >  종가 701.31"
+          "detail": "SAR 741.53  >  종가 690.33"
         }
       ]
     },
@@ -354,9 +458,14 @@
       "name": "MCHP",
       "signals": [
         {
+          "type": "stoch_oversold_exit",
+          "label": "🔵 Slow Stoch %K 침체선(20) 상향돌파",
+          "detail": "%K 12.2 → 21.7  |  %D 15.1"
+        },
+        {
           "type": "stoch_golden_cross",
           "label": "🟡 Slow Stoch %K/%D 골든크로스",
-          "detail": "%K 17.6  ↑  %D 13.7"
+          "detail": "%K 21.7  ↑  %D 15.1"
         }
       ]
     },
@@ -366,31 +475,14 @@
       "name": "기가비스",
       "signals": [
         {
-          "type": "cci_zero_cross",
-          "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -14.8 → 당일 14.3"
+          "type": "cci_100_cross",
+          "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
+          "detail": "전일 99.6 → 당일 167.3"
         },
         {
-          "type": "stoch_golden_cross",
-          "label": "🟡 Slow Stoch %K/%D 골든크로스",
-          "detail": "%K 30.0  ↑  %D 23.4"
-        }
-      ]
-    },
-    "347850_kosdaq": {
-      "ticker": "347850",
-      "market": "kosdaq",
-      "name": "디앤디파마텍",
-      "signals": [
-        {
-          "type": "stoch_oversold_exit",
-          "label": "🔵 Slow Stoch %K 침체선(20) 상향돌파",
-          "detail": "%K 16.7 → 34.8  |  %D 21.9"
-        },
-        {
-          "type": "stoch_golden_cross",
-          "label": "🟡 Slow Stoch %K/%D 골든크로스",
-          "detail": "%K 34.8  ↑  %D 21.9"
+          "type": "sar_buy",
+          "label": "🟢 파라볼릭 SAR 매수 신호 (하락→상승 전환)",
+          "detail": "SAR 71700.0  <  종가 91900.0"
         }
       ]
     },
@@ -402,7 +494,7 @@
         {
           "type": "cci_100_cross",
           "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
-          "detail": "전일 74.9 → 당일 131.8"
+          "detail": "전일 74.9 → 당일 148.6"
         }
       ]
     },
@@ -412,9 +504,14 @@
       "name": "NXP Semiconductors N.V.",
       "signals": [
         {
+          "type": "stoch_oversold_exit",
+          "label": "🔵 Slow Stoch %K 침체선(20) 상향돌파",
+          "detail": "%K 6.3 → 21.2  |  %D 11.5"
+        },
+        {
           "type": "stoch_golden_cross",
           "label": "🟡 Slow Stoch %K/%D 골든크로스",
-          "detail": "%K 20.0  ↑  %D 11.1"
+          "detail": "%K 21.2  ↑  %D 11.5"
         }
       ]
     },
@@ -426,7 +523,7 @@
         {
           "type": "cci_100_cross",
           "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
-          "detail": "전일 60.8 → 당일 102.8"
+          "detail": "전일 60.8 → 당일 115.8"
         }
       ]
     }
