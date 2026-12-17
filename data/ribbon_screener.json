@@ -1,34 +1,33 @@
 {
-  "updated_at": "2026-12-16 10:40",
+  "updated_at": "2026-12-17 04:01",
   "summary": {
     "kr": 0,
-    "us": 2,
-    "coin": 1
+    "us": 3,
+    "coin": 0
   },
   "kr": [],
   "us": [
     {
-      "ticker": "SNPS",
-      "name": "SNPS",
+      "ticker": "NFLX",
+      "name": "NFLX",
       "market": "us",
-      "prev_norm": -0.014,
-      "curr_norm": 0.031
+      "prev_norm": -0.0009,
+      "curr_norm": 0.0048
     },
     {
-      "ticker": "AMT",
-      "name": "AMT",
+      "ticker": "MPWR",
+      "name": "MPWR",
       "market": "us",
-      "prev_norm": -0.0066,
-      "curr_norm": 0.006
+      "prev_norm": -0.0087,
+      "curr_norm": 0.0074
+    },
+    {
+      "ticker": "ALAB",
+      "name": "ALAB",
+      "market": "us",
+      "prev_norm": -0.0179,
+      "curr_norm": 0.0156
     }
   ],
-  "coin": [
-    {
-      "ticker": "PYUSD",
-      "name": "PayPal USD",
-      "market": "coin",
-      "prev_norm": -0.007,
-      "curr_norm": 0.0
-    }
-  ]
+  "coin": []
 }
