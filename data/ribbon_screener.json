@@ -1,25 +1,39 @@
 {
-  "updated_at": "2026-12-17 04:01",
+  "updated_at": "2026-12-18 03:23",
   "summary": {
     "kr": 0,
-    "us": 3,
+    "us": 7,
     "coin": 0
   },
   "kr": [],
   "us": [
     {
-      "ticker": "NFLX",
-      "name": "NFLX",
+      "ticker": "ASML",
+      "name": "ASML",
       "market": "us",
-      "prev_norm": -0.0009,
-      "curr_norm": 0.0048
+      "prev_norm": -0.0557,
+      "curr_norm": 0.0001
     },
     {
-      "ticker": "MPWR",
-      "name": "MPWR",
+      "ticker": "KLAC",
+      "name": "KLAC",
       "market": "us",
-      "prev_norm": -0.0087,
-      "curr_norm": 0.0074
+      "prev_norm": -0.0131,
+      "curr_norm": 0.0235
+    },
+    {
+      "ticker": "CDNS",
+      "name": "CDNS",
+      "market": "us",
+      "prev_norm": -0.0101,
+      "curr_norm": 0.0305
+    },
+    {
+      "ticker": "MELI",
+      "name": "MELI",
+      "market": "us",
+      "prev_norm": -0.0141,
+      "curr_norm": 0.0037
     },
     {
       "ticker": "ALAB",
@@ -27,6 +41,20 @@
       "market": "us",
       "prev_norm": -0.0179,
       "curr_norm": 0.0156
+    },
+    {
+      "ticker": "MCHP",
+      "name": "MCHP",
+      "market": "us",
+      "prev_norm": -0.0034,
+      "curr_norm": 0.0486
+    },
+    {
+      "ticker": "A",
+      "name": "A",
+      "market": "us",
+      "prev_norm": -0.009,
+      "curr_norm": 0.0212
     }
   ],
   "coin": []
