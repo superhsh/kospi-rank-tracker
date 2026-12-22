@@ -1,69 +1,90 @@
 {
-  "updated_at": "2026-12-19 03:17",
+  "updated_at": "2026-12-22 04:58",
   "summary": {
     "kr": 0,
-    "us": 5,
-    "coin": 3
+    "us": 10,
+    "coin": 1
   },
   "kr": [],
   "us": [
     {
-      "ticker": "AMD",
-      "name": "AMD",
+      "ticker": "AMZN",
+      "name": "AMZN",
       "market": "us",
-      "prev_norm": -0.0046,
-      "curr_norm": 0.0517
+      "prev_norm": -0.0308,
+      "curr_norm": 0.0235
     },
     {
-      "ticker": "CEG",
-      "name": "CEG",
+      "ticker": "GOOGL",
+      "name": "GOOGL",
       "market": "us",
-      "prev_norm": -0.0289,
-      "curr_norm": 0.0426
+      "prev_norm": -0.0194,
+      "curr_norm": 0.0324
     },
     {
-      "ticker": "CMCSA",
-      "name": "CMCSA",
+      "ticker": "GOOG",
+      "name": "GOOG",
       "market": "us",
-      "prev_norm": -0.0077,
-      "curr_norm": 0.0021
+      "prev_norm": -0.0312,
+      "curr_norm": 0.0226
     },
     {
-      "ticker": "NXPI",
-      "name": "NXPI",
+      "ticker": "TXN",
+      "name": "TXN",
       "market": "us",
-      "prev_norm": -0.0336,
-      "curr_norm": 0.0071
+      "prev_norm": -0.0287,
+      "curr_norm": 0.0206
     },
     {
-      "ticker": "AME",
-      "name": "AME",
+      "ticker": "LRCX",
+      "name": "LRCX",
       "market": "us",
-      "prev_norm": -0.032,
-      "curr_norm": 0.0095
+      "prev_norm": -0.0068,
+      "curr_norm": 0.0108
+    },
+    {
+      "ticker": "ADI",
+      "name": "ADI",
+      "market": "us",
+      "prev_norm": -0.0346,
+      "curr_norm": 0.0155
+    },
+    {
+      "ticker": "ABNB",
+      "name": "ABNB",
+      "market": "us",
+      "prev_norm": -0.0052,
+      "curr_norm": 0.002
+    },
+    {
+      "ticker": "MRNA",
+      "name": "MRNA",
+      "market": "us",
+      "prev_norm": -0.019,
+      "curr_norm": 0.006
+    },
+    {
+      "ticker": "GM",
+      "name": "GM",
+      "market": "us",
+      "prev_norm": -0.0377,
+      "curr_norm": 0.0467
+    },
+    {
+      "ticker": "APH",
+      "name": "APH",
+      "market": "us",
+      "prev_norm": -0.0238,
+      "curr_norm": 0.0146
     }
   ],
   "coin": [
     {
-      "ticker": "DAI",
-      "name": "Dai",
+      "ticker": "LINK",
+      "name": "Chainlink",
       "market": "coin",
-      "prev_norm": -0.0027,
-      "curr_norm": 0.0004
-    },
-    {
-      "ticker": "RLUSD",
-      "name": "Ripple USD",
-      "market": "coin",
-      "prev_norm": -0.0003,
-      "curr_norm": 0.0
-    },
-    {
-      "ticker": "AVAX",
-      "name": "Avalanche",
-      "market": "coin",
-      "prev_norm": -0.0385,
-      "curr_norm": 0.0083
+      "prev_norm": -0.0223,
+      "curr_norm": 0.0015
     }
   ]
 }
