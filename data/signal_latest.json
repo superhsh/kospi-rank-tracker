@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 17:45",
+  "updated_at": "2026-12-22 03:40",
   "signals": {
     "PLUG_us": {
       "ticker": "PLUG",
@@ -21,7 +21,7 @@
         {
           "type": "sar_buy",
           "label": "🟢 파라볼릭 SAR 매수 신호 (하락→상승 전환)",
-          "detail": "SAR 2.56  <  종가 3.06"
+          "detail": "SAR 2.56  <  종가 3.01"
         }
       ]
     },
@@ -33,7 +33,7 @@
         {
           "type": "cci_100_cross",
           "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
-          "detail": "전일 72.1 → 당일 140.4"
+          "detail": "전일 72.1 → 당일 138.2"
         }
       ]
     },
@@ -45,12 +45,12 @@
         {
           "type": "cci_100_cross",
           "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
-          "detail": "전일 88.5 → 당일 124.8"
+          "detail": "전일 88.5 → 당일 120.1"
         },
         {
           "type": "sar_buy",
           "label": "🟢 파라볼릭 SAR 매수 신호 (하락→상승 전환)",
-          "detail": "SAR 62.9  <  종가 75.76"
+          "detail": "SAR 62.9  <  종가 75.05"
         }
       ]
     },
@@ -62,12 +62,12 @@
         {
           "type": "cci_zero_cross",
           "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -37.8 → 당일 62.0"
+          "detail": "전일 -37.8 → 당일 57.3"
         },
         {
           "type": "sar_buy",
           "label": "🟢 파라볼릭 SAR 매수 신호 (하락→상승 전환)",
-          "detail": "SAR 3.2  <  종가 3.84"
+          "detail": "SAR 3.2  <  종가 3.82"
         }
       ]
     },
@@ -79,17 +79,17 @@
         {
           "type": "cci_100_cross",
           "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
-          "detail": "전일 33.2 → 당일 212.0"
+          "detail": "전일 33.2 → 당일 210.5"
         },
         {
           "type": "sar_buy",
           "label": "🟢 파라볼릭 SAR 매수 신호 (하락→상승 전환)",
-          "detail": "SAR 21.74  <  종가 32.44"
+          "detail": "SAR 21.74  <  종가 32.83"
         },
         {
           "type": "ribbon_buy",
           "label": "🟢 Ribbon 매수 신호 (하락→상승 전환)",
-          "detail": "전일 norm -0.001 → 당일 norm 0.076"
+          "detail": "전일 norm -0.001 → 당일 norm 0.079"
         }
       ]
     },
@@ -101,7 +101,7 @@
         {
           "type": "sar_buy",
           "label": "🟢 파라볼릭 SAR 매수 신호 (하락→상승 전환)",
-          "detail": "SAR 30.58  <  종가 34.62"
+          "detail": "SAR 30.58  <  종가 34.42"
         }
       ]
     },
@@ -113,12 +113,12 @@
         {
           "type": "cci_100_cross",
           "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
-          "detail": "전일 54.8 → 당일 124.3"
+          "detail": "전일 54.8 → 당일 111.2"
         },
         {
           "type": "ribbon_buy",
           "label": "🟢 Ribbon 매수 신호 (하락→상승 전환)",
-          "detail": "전일 norm -0.014 → 당일 norm 0.04"
+          "detail": "전일 norm -0.014 → 당일 norm 0.033"
         }
       ]
     },
@@ -130,12 +130,12 @@
         {
           "type": "cci_zero_cross",
           "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -0.2 → 당일 19.0"
+          "detail": "전일 -0.2 → 당일 16.9"
         },
         {
           "type": "sar_buy",
           "label": "🟢 파라볼릭 SAR 매수 신호 (하락→상승 전환)",
-          "detail": "SAR 118.25  <  종가 142.05"
+          "detail": "SAR 118.25  <  종가 141.44"
         }
       ]
     },
@@ -147,7 +147,7 @@
         {
           "type": "cci_zero_cross",
           "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -33.7 → 당일 17.0"
+          "detail": "전일 -33.7 → 당일 12.6"
         }
       ]
     },
@@ -159,7 +159,7 @@
         {
           "type": "stoch_oversold_exit",
           "label": "🔵 Slow Stoch %K 침체선(20) 상향돌파",
-          "detail": "%K 19.9 → 33.9  |  %D 22.6"
+          "detail": "%K 19.9 → 30.8  |  %D 21.6"
         }
       ]
     },
@@ -171,7 +171,7 @@
         {
           "type": "cci_100_cross",
           "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
-          "detail": "전일 34.2 → 당일 108.7"
+          "detail": "전일 34.2 → 당일 112.7"
         }
       ]
     },
@@ -183,12 +183,12 @@
         {
           "type": "cci_zero_cross",
           "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -12.9 → 당일 10.2"
+          "detail": "전일 -12.9 → 당일 8.6"
         },
         {
           "type": "sar_buy",
           "label": "🟢 파라볼릭 SAR 매수 신호 (하락→상승 전환)",
-          "detail": "SAR 10.05  <  종가 12.81"
+          "detail": "SAR 10.05  <  종가 12.73"
         }
       ]
     },
@@ -200,7 +200,7 @@
         {
           "type": "sar_buy",
           "label": "🟢 파라볼릭 SAR 매수 신호 (하락→상승 전환)",
-          "detail": "SAR 2.04  <  종가 2.51"
+          "detail": "SAR 2.04  <  종가 2.36"
         }
       ]
     },
@@ -210,9 +210,26 @@
       "name": "FSLR",
       "signals": [
         {
+          "type": "cci_100_cross",
+          "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
+          "detail": "전일 38.3 → 당일 105.7"
+        },
+        {
           "type": "sar_buy",
           "label": "🟢 파라볼릭 SAR 매수 신호 (하락→상승 전환)",
-          "detail": "SAR 134.55  <  종가 150.95"
+          "detail": "SAR 134.55  <  종가 153.15"
+        }
+      ]
+    },
+    "443060_kospi": {
+      "ticker": "443060",
+      "market": "kospi",
+      "name": "HD현대마린솔루션",
+      "signals": [
+        {
+          "type": "cci_100_cross",
+          "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
+          "detail": "전일 83.0 → 당일 108.1"
         }
       ]
     },
@@ -224,7 +241,7 @@
         {
           "type": "cci_zero_cross",
           "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -10.7 → 당일 66.5"
+          "detail": "전일 -10.7 → 당일 66.8"
         },
         {
           "type": "sar_buy",
@@ -241,19 +258,19 @@
         {
           "type": "cci_100_cross",
           "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
-          "detail": "전일 49.9 → 당일 113.6"
+          "detail": "전일 49.9 → 당일 118.4"
         }
       ]
     },
-    "347850_kosdaq": {
-      "ticker": "347850",
+    "090710_kosdaq": {
+      "ticker": "090710",
       "market": "kosdaq",
-      "name": "디앤디파마텍",
+      "name": "휴림로봇",
       "signals": [
         {
-          "type": "cci_zero_cross",
-          "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -11.8 → 당일 26.9"
+          "type": "sar_sell",
+          "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
+          "detail": "SAR 8220.0  >  종가 6970.0"
         }
       ]
     }
