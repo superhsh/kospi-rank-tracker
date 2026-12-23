@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 04:58",
+  "updated_at": "2026-12-23 04:12",
   "summary": {
     "kr": 0,
     "us": 10,
@@ -80,11 +80,11 @@
   ],
   "coin": [
     {
-      "ticker": "LINK",
-      "name": "Chainlink",
+      "ticker": "DOGE",
+      "name": "Dogecoin",
       "market": "coin",
-      "prev_norm": -0.0223,
-      "curr_norm": 0.0015
+      "prev_norm": -0.0265,
+      "curr_norm": 0.0032
     }
   ]
 }
