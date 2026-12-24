@@ -1,90 +1,33 @@
 {
-  "updated_at": "2026-12-23 04:12",
+  "updated_at": "2026-12-24 04:18",
   "summary": {
     "kr": 0,
-    "us": 10,
-    "coin": 1
+    "us": 0,
+    "coin": 3
   },
   "kr": [],
-  "us": [
-    {
-      "ticker": "AMZN",
-      "name": "AMZN",
-      "market": "us",
-      "prev_norm": -0.0308,
-      "curr_norm": 0.0235
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "GOOGL",
-      "market": "us",
-      "prev_norm": -0.0194,
-      "curr_norm": 0.0324
-    },
-    {
-      "ticker": "GOOG",
-      "name": "GOOG",
-      "market": "us",
-      "prev_norm": -0.0312,
-      "curr_norm": 0.0226
-    },
-    {
-      "ticker": "TXN",
-      "name": "TXN",
-      "market": "us",
-      "prev_norm": -0.0287,
-      "curr_norm": 0.0206
-    },
-    {
-      "ticker": "LRCX",
-      "name": "LRCX",
-      "market": "us",
-      "prev_norm": -0.0068,
-      "curr_norm": 0.0108
-    },
-    {
-      "ticker": "ADI",
-      "name": "ADI",
-      "market": "us",
-      "prev_norm": -0.0346,
-      "curr_norm": 0.0155
-    },
-    {
-      "ticker": "ABNB",
-      "name": "ABNB",
-      "market": "us",
-      "prev_norm": -0.0052,
-      "curr_norm": 0.002
-    },
-    {
-      "ticker": "MRNA",
-      "name": "MRNA",
-      "market": "us",
-      "prev_norm": -0.019,
-      "curr_norm": 0.006
-    },
-    {
-      "ticker": "GM",
-      "name": "GM",
-      "market": "us",
-      "prev_norm": -0.0377,
-      "curr_norm": 0.0467
-    },
-    {
-      "ticker": "APH",
-      "name": "APH",
-      "market": "us",
-      "prev_norm": -0.0238,
-      "curr_norm": 0.0146
-    }
-  ],
+  "us": [],
   "coin": [
     {
-      "ticker": "DOGE",
-      "name": "Dogecoin",
+      "ticker": "SOL",
+      "name": "Solana",
       "market": "coin",
-      "prev_norm": -0.0265,
-      "curr_norm": 0.0032
+      "prev_norm": -0.0161,
+      "curr_norm": 0.0008
+    },
+    {
+      "ticker": "ZEC",
+      "name": "Zcash",
+      "market": "coin",
+      "prev_norm": -0.0091,
+      "curr_norm": 0.0029
+    },
+    {
+      "ticker": "DAI",
+      "name": "Dai",
+      "market": "coin",
+      "prev_norm": -0.0012,
+      "curr_norm": 0.0017
     }
   ]
 }
