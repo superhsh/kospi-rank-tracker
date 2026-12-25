@@ -1,33 +1,104 @@
 {
-  "updated_at": "2026-12-24 04:18",
+  "updated_at": "2026-12-25 03:59",
   "summary": {
     "kr": 0,
-    "us": 0,
-    "coin": 3
+    "us": 7,
+    "coin": 6
   },
   "kr": [],
-  "us": [],
-  "coin": [
+  "us": [
     {
-      "ticker": "SOL",
-      "name": "Solana",
-      "market": "coin",
-      "prev_norm": -0.0161,
-      "curr_norm": 0.0008
+      "ticker": "AMGN",
+      "name": "AMGN",
+      "market": "us",
+      "prev_norm": -0.0093,
+      "curr_norm": 0.0068
     },
     {
-      "ticker": "ZEC",
-      "name": "Zcash",
+      "ticker": "TMUS",
+      "name": "TMUS",
+      "market": "us",
+      "prev_norm": -0.024,
+      "curr_norm": 0.0375
+    },
+    {
+      "ticker": "CTAS",
+      "name": "CTAS",
+      "market": "us",
+      "prev_norm": -0.0178,
+      "curr_norm": 0.0213
+    },
+    {
+      "ticker": "HON",
+      "name": "HON",
+      "market": "us",
+      "prev_norm": -0.0005,
+      "curr_norm": 0.0451
+    },
+    {
+      "ticker": "ABT",
+      "name": "ABT",
+      "market": "us",
+      "prev_norm": -0.0032,
+      "curr_norm": 0.0386
+    },
+    {
+      "ticker": "BAC",
+      "name": "BAC",
+      "market": "us",
+      "prev_norm": -0.0416,
+      "curr_norm": 0.0115
+    },
+    {
+      "ticker": "BRK-B",
+      "name": "BRK-B",
+      "market": "us",
+      "prev_norm": -0.0474,
+      "curr_norm": 0.0158
+    }
+  ],
+  "coin": [
+    {
+      "ticker": "BTC",
+      "name": "Bitcoin",
       "market": "coin",
-      "prev_norm": -0.0091,
-      "curr_norm": 0.0029
+      "prev_norm": -0.037,
+      "curr_norm": 0.0098
+    },
+    {
+      "ticker": "BNB",
+      "name": "BNB",
+      "market": "coin",
+      "prev_norm": -0.0161,
+      "curr_norm": 0.0217
+    },
+    {
+      "ticker": "XRP",
+      "name": "XRP",
+      "market": "coin",
+      "prev_norm": -0.0212,
+      "curr_norm": 0.0151
+    },
+    {
+      "ticker": "XLM",
+      "name": "Stellar",
+      "market": "coin",
+      "prev_norm": -0.0013,
+      "curr_norm": 0.0169
     },
     {
       "ticker": "DAI",
       "name": "Dai",
       "market": "coin",
-      "prev_norm": -0.0012,
-      "curr_norm": 0.0017
+      "prev_norm": -0.0002,
+      "curr_norm": 0.0013
+    },
+    {
+      "ticker": "BCH",
+      "name": "Bitcoin Cash",
+      "market": "coin",
+      "prev_norm": -0.0074,
+      "curr_norm": 0.0041
     }
   ]
 }
