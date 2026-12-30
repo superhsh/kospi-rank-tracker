@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 16:21",
+  "updated_at": "2026-12-30 03:13",
   "signals": {
     "IREN_us": {
       "ticker": "IREN",
@@ -9,7 +9,7 @@
         {
           "type": "sar_buy",
           "label": "🟢 파라볼릭 SAR 매수 신호 (하락→상승 전환)",
-          "detail": "SAR 11.07  <  종가 14.05"
+          "detail": "SAR 11.07  <  종가 14.12"
         }
       ]
     },
@@ -21,7 +21,7 @@
         {
           "type": "ribbon_buy",
           "label": "🟢 Ribbon 매수 신호 (하락→상승 전환)",
-          "detail": "전일 norm -0.011 → 당일 norm 0.015"
+          "detail": "전일 norm -0.011 → 당일 norm 0.012"
         }
       ]
     },
@@ -33,7 +33,19 @@
         {
           "type": "cci_zero_cross",
           "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -44.0 → 당일 56.0"
+          "detail": "전일 -44.0 → 당일 50.2"
+        }
+      ]
+    },
+    "RKLB_us": {
+      "ticker": "RKLB",
+      "market": "us",
+      "name": "RKLB",
+      "signals": [
+        {
+          "type": "sar_sell",
+          "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
+          "detail": "SAR 65.17  >  종가 53.67"
         }
       ]
     },
@@ -45,7 +57,7 @@
         {
           "type": "cci_zero_cross",
           "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -6.4 → 당일 30.3"
+          "detail": "전일 -6.4 → 당일 21.3"
         }
       ]
     },
@@ -57,7 +69,7 @@
         {
           "type": "cci_zero_cross",
           "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -10.6 → 당일 6.9"
+          "detail": "전일 -10.6 → 당일 1.1"
         }
       ]
     },
@@ -69,7 +81,7 @@
         {
           "type": "ribbon_buy",
           "label": "🟢 Ribbon 매수 신호 (하락→상승 전환)",
-          "detail": "전일 norm -0.021 → 당일 norm 0.015"
+          "detail": "전일 norm -0.021 → 당일 norm 0.018"
         }
       ]
     },
@@ -79,21 +91,21 @@
       "name": "제주반도체",
       "signals": [
         {
-          "type": "sar_sell",
-          "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
-          "detail": "SAR 60800.0  >  종가 48250.0"
+          "type": "stoch_golden_cross",
+          "label": "🟡 Slow Stoch %K/%D 골든크로스",
+          "detail": "%K 17.2  ↑  %D 14.7"
         }
       ]
     },
-    "166090_kosdaq": {
-      "ticker": "166090",
+    "417200_kosdaq": {
+      "ticker": "417200",
       "market": "kosdaq",
-      "name": "하나머티리얼즈",
+      "name": "LS머트리얼즈",
       "signals": [
         {
-          "type": "sar_sell",
-          "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
-          "detail": "SAR 48150.0  >  종가 41150.0"
+          "type": "cci_100_cross",
+          "label": "🚀 CCI +100선 상향돌파 (과매수 진입)",
+          "detail": "전일 64.7 → 당일 113.1"
         }
       ]
     },
@@ -105,19 +117,36 @@
         {
           "type": "cci_zero_cross",
           "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -2.9 → 당일 25.1"
+          "detail": "전일 -2.9 → 당일 29.0"
         }
       ]
     },
-    "NXPI_us": {
-      "ticker": "NXPI",
-      "market": "us",
-      "name": "NXP Semiconductors N.V.",
+    "003670_kospi": {
+      "ticker": "003670",
+      "market": "kospi",
+      "name": "포스코퓨처엠",
       "signals": [
         {
-          "type": "stoch_golden_cross",
-          "label": "🟡 Slow Stoch %K/%D 골든크로스",
-          "detail": "%K 69.5  ↑  %D 68.9"
+          "type": "cci_zero_cross",
+          "label": "📈 CCI 기준선(0) 상향돌파",
+          "detail": "전일 -65.9 → 당일 18.8"
+        },
+        {
+          "type": "sar_buy",
+          "label": "🟢 파라볼릭 SAR 매수 신호 (하락→상승 전환)",
+          "detail": "SAR 163100.0  <  종가 182600.0"
+        }
+      ]
+    },
+    "007660_kospi": {
+      "ticker": "007660",
+      "market": "kospi",
+      "name": "이수페타시스",
+      "signals": [
+        {
+          "type": "stoch_oversold_exit",
+          "label": "🔵 Slow Stoch %K 침체선(20) 상향돌파",
+          "detail": "%K 17.9 → 24.9  |  %D 17.5"
         }
       ]
     }
