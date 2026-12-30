@@ -1,60 +1,74 @@
 {
-  "updated_at": "2026-12-29 05:25",
+  "updated_at": "2026-12-30 04:20",
   "summary": {
     "kr": 0,
-    "us": 7,
+    "us": 9,
     "coin": 0
   },
   "kr": [],
   "us": [
     {
-      "ticker": "PEP",
-      "name": "PEP",
+      "ticker": "MSFT",
+      "name": "MSFT",
       "market": "us",
-      "prev_norm": -0.0288,
-      "curr_norm": 0.0079
+      "prev_norm": -0.0052,
+      "curr_norm": 0.0258
     },
     {
-      "ticker": "ADP",
-      "name": "ADP",
+      "ticker": "AEP",
+      "name": "AEP",
       "market": "us",
-      "prev_norm": -0.0264,
-      "curr_norm": 0.0107
+      "prev_norm": -0.0236,
+      "curr_norm": 0.0019
     },
     {
-      "ticker": "INTU",
-      "name": "INTU",
+      "ticker": "IDXX",
+      "name": "IDXX",
       "market": "us",
-      "prev_norm": -0.0152,
-      "curr_norm": 0.0253
+      "prev_norm": -0.0075,
+      "curr_norm": 0.0064
     },
     {
-      "ticker": "PCAR",
-      "name": "PCAR",
+      "ticker": "FANG",
+      "name": "FANG",
       "market": "us",
-      "prev_norm": -0.0072,
-      "curr_norm": 0.0259
+      "prev_norm": -0.0121,
+      "curr_norm": 0.0226
     },
     {
-      "ticker": "ABBV",
-      "name": "ABBV",
+      "ticker": "PYPL",
+      "name": "PYPL",
       "market": "us",
-      "prev_norm": -0.0213,
-      "curr_norm": 0.0111
+      "prev_norm": -0.0155,
+      "curr_norm": 0.0064
     },
     {
-      "ticker": "MO",
-      "name": "MO",
+      "ticker": "FER",
+      "name": "FER",
       "market": "us",
-      "prev_norm": -0.0278,
-      "curr_norm": 0.0212
+      "prev_norm": -0.0021,
+      "curr_norm": 0.0092
     },
     {
-      "ticker": "BAX",
-      "name": "BAX",
+      "ticker": "MSTR",
+      "name": "MSTR",
       "market": "us",
-      "prev_norm": -0.0093,
-      "curr_norm": 0.0042
+      "prev_norm": -0.0208,
+      "curr_norm": 0.0184
+    },
+    {
+      "ticker": "ARES",
+      "name": "ARES",
+      "market": "us",
+      "prev_norm": -0.0039,
+      "curr_norm": 0.0067
+    },
+    {
+      "ticker": "BLK",
+      "name": "BLK",
+      "market": "us",
+      "prev_norm": -0.0103,
+      "curr_norm": 0.0278
     }
   ],
   "coin": []
