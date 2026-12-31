@@ -1,74 +1,25 @@
 {
-  "updated_at": "2026-12-30 04:20",
+  "updated_at": "2026-12-31 04:31",
   "summary": {
     "kr": 0,
-    "us": 9,
+    "us": 2,
     "coin": 0
   },
   "kr": [],
   "us": [
     {
-      "ticker": "MSFT",
-      "name": "MSFT",
+      "ticker": "PAYX",
+      "name": "PAYX",
       "market": "us",
-      "prev_norm": -0.0052,
-      "curr_norm": 0.0258
+      "prev_norm": -0.034,
+      "curr_norm": 0.001
     },
     {
-      "ticker": "AEP",
-      "name": "AEP",
+      "ticker": "MMM",
+      "name": "MMM",
       "market": "us",
-      "prev_norm": -0.0236,
-      "curr_norm": 0.0019
-    },
-    {
-      "ticker": "IDXX",
-      "name": "IDXX",
-      "market": "us",
-      "prev_norm": -0.0075,
-      "curr_norm": 0.0064
-    },
-    {
-      "ticker": "FANG",
-      "name": "FANG",
-      "market": "us",
-      "prev_norm": -0.0121,
-      "curr_norm": 0.0226
-    },
-    {
-      "ticker": "PYPL",
-      "name": "PYPL",
-      "market": "us",
-      "prev_norm": -0.0155,
-      "curr_norm": 0.0064
-    },
-    {
-      "ticker": "FER",
-      "name": "FER",
-      "market": "us",
-      "prev_norm": -0.0021,
-      "curr_norm": 0.0092
-    },
-    {
-      "ticker": "MSTR",
-      "name": "MSTR",
-      "market": "us",
-      "prev_norm": -0.0208,
-      "curr_norm": 0.0184
-    },
-    {
-      "ticker": "ARES",
-      "name": "ARES",
-      "market": "us",
-      "prev_norm": -0.0039,
-      "curr_norm": 0.0067
-    },
-    {
-      "ticker": "BLK",
-      "name": "BLK",
-      "market": "us",
-      "prev_norm": -0.0103,
-      "curr_norm": 0.0278
+      "prev_norm": -0.006,
+      "curr_norm": 0.0028
     }
   ],
   "coin": []
