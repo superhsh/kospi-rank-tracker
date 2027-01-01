@@ -1,25 +1,18 @@
 {
-  "updated_at": "2026-12-31 04:31",
+  "updated_at": "2027-01-01 04:47",
   "summary": {
     "kr": 0,
-    "us": 2,
+    "us": 1,
     "coin": 0
   },
   "kr": [],
   "us": [
     {
-      "ticker": "PAYX",
-      "name": "PAYX",
+      "ticker": "WDAY",
+      "name": "WDAY",
       "market": "us",
-      "prev_norm": -0.034,
-      "curr_norm": 0.001
-    },
-    {
-      "ticker": "MMM",
-      "name": "MMM",
-      "market": "us",
-      "prev_norm": -0.006,
-      "curr_norm": 0.0028
+      "prev_norm": -0.0091,
+      "curr_norm": 0.0108
     }
   ],
   "coin": []
