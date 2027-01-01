@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-31 16:10",
+  "updated_at": "2027-01-01 03:29",
   "signals": {
+    "RKLB_us": {
+      "ticker": "RKLB",
+      "market": "us",
+      "name": "RKLB",
+      "signals": [
+        {
+          "type": "stoch_golden_cross",
+          "label": "🟡 Slow Stoch %K/%D 골든크로스",
+          "detail": "%K 10.1  ↑  %D 8.6"
+        }
+      ]
+    },
+    "TSLA_us": {
+      "ticker": "TSLA",
+      "market": "us",
+      "name": "TSLA",
+      "signals": [
+        {
+          "type": "stoch_golden_cross",
+          "label": "🟡 Slow Stoch %K/%D 골든크로스",
+          "detail": "%K 36.0  ↑  %D 35.1"
+        }
+      ]
+    },
     "SYM_us": {
       "ticker": "SYM",
       "market": "us",
@@ -9,7 +33,7 @@
         {
           "type": "sar_sell",
           "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
-          "detail": "SAR 36.16  >  종가 30.74"
+          "detail": "SAR 36.16  >  종가 30.72"
         }
       ]
     },
@@ -21,7 +45,19 @@
         {
           "type": "sar_sell",
           "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
-          "detail": "SAR 24.3  >  종가 18.83"
+          "detail": "SAR 24.3  >  종가 19.24"
+        }
+      ]
+    },
+    "VRT_us": {
+      "ticker": "VRT",
+      "market": "us",
+      "name": "VRT",
+      "signals": [
+        {
+          "type": "sar_sell",
+          "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
+          "detail": "SAR 211.98  >  종가 176.13"
         }
       ]
     },
@@ -33,7 +69,7 @@
         {
           "type": "sar_sell",
           "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
-          "detail": "SAR 244.0  >  종가 191.89"
+          "detail": "SAR 244.0  >  종가 193.04"
         }
       ]
     },
@@ -45,7 +81,7 @@
         {
           "type": "sar_sell",
           "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
-          "detail": "SAR 11.58  >  종가 8.81"
+          "detail": "SAR 11.58  >  종가 8.94"
         }
       ]
     },
@@ -57,7 +93,7 @@
         {
           "type": "cci_zero_cross",
           "label": "📈 CCI 기준선(0) 상향돌파",
-          "detail": "전일 -3.5 → 당일 67.4"
+          "detail": "전일 -3.5 → 당일 48.1"
         }
       ]
     },
@@ -90,6 +126,30 @@
         }
       ]
     },
+    "NEAR_coin": {
+      "ticker": "NEAR",
+      "market": "coin",
+      "name": "NEAR Protocol",
+      "signals": [
+        {
+          "type": "sar_sell",
+          "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
+          "detail": "SAR 49.7  >  종가 49.54"
+        }
+      ]
+    },
+    "ATOM_coin": {
+      "ticker": "ATOM",
+      "market": "coin",
+      "name": "Cosmos Hub",
+      "signals": [
+        {
+          "type": "stoch_golden_cross",
+          "label": "🟡 Slow Stoch %K/%D 골든크로스",
+          "detail": "%K 57.4  ↑  %D 53.3"
+        }
+      ]
+    },
     "347850_kosdaq": {
       "ticker": "347850",
       "market": "kosdaq",
@@ -110,7 +170,7 @@
         {
           "type": "sar_sell",
           "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
-          "detail": "SAR 383.55  >  종가 347.86"
+          "detail": "SAR 383.55  >  종가 346.05"
         }
       ]
     },
@@ -122,7 +182,7 @@
         {
           "type": "sar_sell",
           "label": "🔴 파라볼릭 SAR 매도 신호 (상승→하락 전환)",
-          "detail": "SAR 176.92  >  종가 154.89"
+          "detail": "SAR 176.92  >  종가 155.54"
         }
       ]
     },
