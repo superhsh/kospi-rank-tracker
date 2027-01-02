@@ -1,9 +1,9 @@
 {
-  "updated_at": "2027-01-01 04:47",
+  "updated_at": "2027-01-02 04:15",
   "summary": {
     "kr": 0,
     "us": 1,
-    "coin": 0
+    "coin": 1
   },
   "kr": [],
   "us": [
@@ -15,5 +15,13 @@
       "curr_norm": 0.0108
     }
   ],
-  "coin": []
+  "coin": [
+    {
+      "ticker": "NEAR",
+      "name": "NEAR Protocol",
+      "market": "coin",
+      "prev_norm": -0.0147,
+      "curr_norm": 0.0375
+    }
+  ]
 }
